@@ -1,0 +1,90 @@
+/**
+ * Styles for Text Message Node
+ * Clean, modern design with smooth interactions
+ */
+
+.text-node {
+  min-width: 200px;
+  background: white;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+}
+
+.text-node:hover {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.text-node.selected {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+/* Node Header */
+.node-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  background: linear-gradient(135deg, #b4f8c8 0%, #a0e7e5 100%);
+  border-radius: 8px 8px 0 0;
+  border-bottom: 1px solid #d1d5db;
+}
+
+.node-icon {
+  font-size: 16px;
+  line-height: 1;
+}
+
+.node-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+/* Node Body */
+.node-body {
+  padding: 12px;
+}
+
+.node-text {
+  margin: 0;
+  font-size: 13px;
+  color: #4b5563;
+  line-height: 1.5;
+  word-break: break-word;
+  white-space: pre-wrap;
+  min-height: 20px;
+}
+
+/* Handles (Connection Points) */
+.node-handle {
+  width: 10px;
+  height: 10px;
+  background: #3b82f6;
+  border: 2px solid white;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+}
+
+.node-handle:hover {
+  width: 14px;
+  height: 14px;
+  background: #2563eb;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.2);
+}
+
+.target-handle {
+  left: -5px;
+}
+
+.source-handle {
+  right: -5px;
+}
+
+/* Make handles more visible when node is hovered */
+.text-node:hover .node-handle {
+  background: #2563eb;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}

@@ -1,0 +1,123 @@
+/**
+ * Styles for Nodes Panel
+ * Right sidebar showing available node types
+ */
+
+.nodes-panel {
+  width: 280px;
+  background: white;
+  border-left: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  box-shadow: -2px 0 8px rgba(0, 0, 0, 0.05);
+  overflow-y: auto;
+}
+
+/* Panel Header */
+.panel-header {
+  padding: 20px;
+  border-bottom: 1px solid #e5e7eb;
+  background: #f9fafb;
+}
+
+.panel-title {
+  margin: 0 0 4px 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.panel-subtitle {
+  margin: 0;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* Nodes Grid */
+.nodes-grid {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Draggable Node Item */
+.draggable-node {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  background: white;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  cursor: grab;
+  transition: all 0.2s ease;
+}
+
+.draggable-node:hover {
+  border-color: #3b82f6;
+  background: #f0f9ff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(59, 130, 246, 0.15);
+}
+
+.draggable-node:active {
+  cursor: grabbing;
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(59, 130, 246, 0.2);
+}
+
+/* Node Icon */
+.node-icon-large {
+  font-size: 28px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+/* Node Info */
+.node-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.node-label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 2px;
+}
+
+.node-description {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* Help Text */
+.panel-help {
+  padding: 16px;
+  margin-top: auto;
+  border-top: 1px solid #e5e7eb;
+  background: #fffbeb;
+}
+
+.panel-help p {
+  margin: 0;
+  font-size: 12px;
+  color: #92400e;
+  line-height: 1.5;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .nodes-panel {
+    width: 240px;
+  }
+
+  .draggable-node {
+    padding: 12px;
+  }
+
+  .node-icon-large {
+    font-size: 24px;
+  }
+}
