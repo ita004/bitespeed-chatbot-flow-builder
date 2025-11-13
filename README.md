@@ -2,7 +2,7 @@
 
 A modern, intuitive visual flow builder for creating chatbot conversations. Built with React, TypeScript, and React Flow.
 
-🔗 **Live Demo**: [Deploy your app and add link here]
+🔗 **Live Demo**: [Live Demo](https://bitespeed-chatbot-flow-builder-snowy.vercel.app/)
 
 ## 📋 Table of Contents
 
@@ -403,7 +403,3 @@ MIT License - feel free to use this code for learning and development.
 ## 👨‍💻 Author
 
 Built with ❤️ for the BiteSpeed Frontend Task
-
----
-
-**Note**: After deploying, update the "Live Demo" link at the top of this README with your deployed application URL.
